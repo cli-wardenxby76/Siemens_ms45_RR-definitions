@@ -63928,7 +63928,7 @@
     <title>c_ti_min</title>
     <description>minimum injection time limitation</description>
     <CATEGORYMEM index="0" category="160" />
-    <EMBEDDEDDATA mmedaddress="0x5E0A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <EMBEDDEDDATA mmedaddress="0x5E0E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>ms</units>
     <decimalpl>3</decimalpl>
     <datatype>0</datatype>
@@ -63956,7 +63956,7 @@
     <title>c_ti_min_thd</title>
     <description>minimum threshold of the injection time limitation</description>
     <CATEGORYMEM index="0" category="160" />
-    <EMBEDDEDDATA mmedaddress="0x5E0E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
+    <EMBEDDEDDATA mmedaddress="0x5E0A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>ms</units>
     <decimalpl>3</decimalpl>
     <datatype>0</datatype>
