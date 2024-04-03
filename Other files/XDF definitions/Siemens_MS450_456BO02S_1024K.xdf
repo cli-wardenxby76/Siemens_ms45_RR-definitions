@@ -52235,11 +52235,11 @@
     <CATEGORYMEM index="0" category="18" />
     <EMBEDDEDDATA mmedaddress="0x581C" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>m</units>
-    <decimalpl>3</decimalpl>
+    <decimalpl>6</decimalpl>
     <datatype>0</datatype>
     <unittype>0</unittype>
     <DALINK index="0" />
-    <MATH equation="0.000000 * X">
+    <MATH equation="0.00000001736109 * X">
       <VAR id="X" />
     </MATH>
   </XDFCONSTANT>
